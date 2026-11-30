@@ -1,0 +1,38 @@
+{
+  "name": "asc842-ifrs16-lease-cli",
+  "version": "1.0.0",
+  "description": "Zero-dependency, 100% offline Node.js CLI & ESM library for FASB ASC 842 & IFRS 16 lease accounting: monthly ROU Asset & Lease Liability amortization ($0.00 maturity tie-out), ASC 842-10-25-2 5-criteria classification & 12-month short-term expedient tests, Balance Sheet Current/Non-Current & 5-year maturity footnote disclosures, and balanced QuickBooks/Xero/NetSuite journal entries.",
+  "type": "module",
+  "main": "src/index.mjs",
+  "exports": {
+    ".": "./src/index.mjs"
+  },
+  "bin": {
+    "asc842-ifrs16-lease": "./bin/cli.mjs"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "asc-842",
+    "ifrs-16",
+    "lease-accounting",
+    "rou-asset",
+    "amortization",
+    "accounting",
+    "cpa",
+    "gaap",
+    "nodejs",
+    "cli"
+  ],
+  "author": "hanzili",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "homepage": "https://asc842.hanzilla.co",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/hanzili/asc842-ifrs16-lease-cli.git"
+  }
+}
