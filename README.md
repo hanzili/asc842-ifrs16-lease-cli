@@ -2,6 +2,9 @@
 
 > **Try it Free in Your Browser (100% Local, Zero Upload):** Build FASB ASC 842 & IFRS 16 lease amortization schedules, 6-sheet Excel (`.xlsx`) CPA audit workpapers, PDF footnote disclosures, and balanced QBO/Xero/NetSuite journal entries completely client-side — a one-time-payment alternative to LeaseQuery, Visual Lease & Trullion. Launch **[ASC842Sheet (`https://asc842.hanzilla.co`)](https://asc842.hanzilla.co)** · [ASC842Sheet vs LeaseQuery](https://asc842.hanzilla.co/vs/leasequery)
 
+> **Need Excel/PDF workpapers for your team?** This CLI is **100% free & MIT-licensed forever**.
+> For teammates wanting browser-local Excel/PDF exports (0 bytes uploaded): **[ASC842Sheet Free Demo](https://asc842.hanzilla.co)** · **[One-Time Pack ($39, 25 exports, No Subscription)](https://buy.stripe.com/28EcN78U9eaN4j2ggXgQE08)** · **[Firm Annual Unlimited ($349/yr, Stripe PDF Invoice)](https://buy.stripe.com/00w5kF8U9d6J16Q6GngQE09)**.
+
 A zero-dependency, 100% offline Node.js CLI & ESM library (`asc842-ifrs16-lease`) for controllers, accounting teams, and CPAs preparing **FASB ASC 842** and **IFRS 16** lease accounting workpapers — with **zero lease contracts or balance sheet schedules uploaded to any server**:
 
 1. **ROU Asset & Lease Liability Amortization Scheduler (`amortize`):** Generates complete monthly schedules for **ASC 842 Operating**, **ASC 842 Finance**, **IFRS 16**, and **Short-Term Exempt (`<=12m`)** leases — supporting Annuity Due (`beginning`) & Ordinary Annuity (`end`) timing, free-rent abatement (negative liability amortization), annual rent escalations, Tenant Improvement (`TI`) allowances, Initial Direct Costs (`IDC`), and prepaid rent. Every schedule enforces an exact **`$0.00` ending Lease Liability** and **`$0.00` ending ROU Asset** tie-out at maturity.
