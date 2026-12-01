@@ -1,13 +1,13 @@
 # asc842-ifrs16-lease-cli
 
+> **Try it Free in Your Browser (100% Local, Zero Upload):** Build FASB ASC 842 & IFRS 16 lease amortization schedules, 6-sheet Excel (`.xlsx`) CPA audit workpapers, PDF footnote disclosures, and balanced QBO/Xero/NetSuite journal entries completely client-side — a one-time-payment alternative to LeaseQuery, Visual Lease & Trullion. Launch **[ASC842Sheet (`https://asc842.hanzilla.co`)](https://asc842.hanzilla.co)** · [ASC842Sheet vs LeaseQuery](https://asc842.hanzilla.co/vs/leasequery)
+
 A zero-dependency, 100% offline Node.js CLI & ESM library (`asc842-ifrs16-lease`) for controllers, accounting teams, and CPAs preparing **FASB ASC 842** and **IFRS 16** lease accounting workpapers — with **zero lease contracts or balance sheet schedules uploaded to any server**:
 
 1. **ROU Asset & Lease Liability Amortization Scheduler (`amortize`):** Generates complete monthly schedules for **ASC 842 Operating**, **ASC 842 Finance**, **IFRS 16**, and **Short-Term Exempt (`<=12m`)** leases — supporting Annuity Due (`beginning`) & Ordinary Annuity (`end`) timing, free-rent abatement (negative liability amortization), annual rent escalations, Tenant Improvement (`TI`) allowances, Initial Direct Costs (`IDC`), and prepaid rent. Every schedule enforces an exact **`$0.00` ending Lease Liability** and **`$0.00` ending ROU Asset** tie-out at maturity.
 2. **FASB `ASC 842-10-25-2` Classification & 12-Month Short-Term Expedient Test (`classify`):** Runs all 5 Finance vs. Operating Lease criteria (Transfer of Ownership, Reasonably Certain Purchase Option, `>= 75%` Major Part of Economic Life bright-line, `>= 90%` Substantially All Fair Value bright-line, Specialized Asset with no alternative use), evaluates the **12-Month Short-Term Practical Expedient** (`ASC 842-20-25-2` / `IFRS 16 par. 5`), and supports IFRS 16 single-lessee-model comparison.
 3. **CPA Audit Footnote Disclosure Pack (`disclosures`):** Computes per-lease and portfolio **Balance Sheet Current (`<12m`) vs. Non-Current (`>12m`)** splits, the **5-Year Undiscounted Cash Flow Maturity Analysis + Thereafter** (`ASC 842-20-50-6`) reconciling strictly to Total Lease Liability (**`$0.00` variance**), **Weighted-Average Remaining Lease Term (Years)**, **Weighted-Average Discount Rate (%)**, and **Fiscal Year Lease Cost & Supplemental Cash Flows**.
 4. **Balanced ERP Journal Entry Generator (`journal`):** Outputs strictly balanced (**Debits = Credits, `$0.00` variance**, zero negative debit/credit lines) monthly recurring and optional initial recognition journal entries formatted for direct upload into **QuickBooks Online (`qbo`)**, **Xero (`xero`)**, and **Oracle NetSuite (`netsuite`)**.
-
-> **Prefer an interactive browser-local ASC 842 / IFRS 16 portfolio workbench, 6-sheet Excel (`.xlsx`) CPA audit workpaper export, and PDF footnote memo generator (zero lease data leaves your browser)?** Use **[ASC842Sheet (`https://asc842.hanzilla.co`)](https://asc842.hanzilla.co)**.
 
 ## Quick Usage
 
